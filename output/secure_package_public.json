@@ -1,0 +1,46 @@
+{
+  "protected_payload": {
+    "student": {
+      "name": "Kevin Rorista Kaban",
+      "nim": "231112119"
+    },
+    "algorithm_summary": {
+      "symmetric": "AES-256-GCM",
+      "asymmetric_key_protection": "RSA-2048-OAEP-SHA256",
+      "key_exchange": "Diffie-Hellman educational parameter",
+      "hash": "SHA-256",
+      "signature": "Schnorr educational parameter",
+      "steganography": "Modified LSB with 32-bit payload length header"
+    },
+    "diffie_hellman": {
+      "p": 2039,
+      "g": 7,
+      "sender_public_A": 1429,
+      "receiver_public_B": 1306
+    },
+    "rsa": {
+      "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqlEO11t/QStwZutcA2D3\nJ7+ioS9H2KmbCY58Toxxi0igKgZYIQZ3gSTO86FvB/JtgKzU7z0KQEPUY65rLW+b\nmNyvgPzPiHrHZXw+xxRPor4q58/uPCW7lrLpQ9iB+LyGhupo4TXB90JGy3dP4/8R\nVdAPUJCvfPJyDQNW5+tThn7q4tR9x7gstOAM4vh6BdHMtSpELXY/NHZLPZN1VSPu\nL/XmFKkvPVO11L5t553iHArzGR8K1bxoloCiOD/B3W6wmfkcinjq7lfLyR+z05re\na3StVqwJ/5E3FYxbNqjhN1M3fCQNgtTgz1w/UlfpvAEKD/ID++VNyenUIag9D2a9\nFwIDAQAB\n-----END PUBLIC KEY-----\n",
+      "encrypted_aes_key_b64": "LktjvDMGE2H7E91Df0KAdUUxPyRBAdvV07b7dYZUpgxbfXCfjcbg86WW2ED5lxOy1enuhFVEWOmq16SKCA+NcifITRkSom/Bz38NIN9wqYvtSdk4XuWq2DYycRe/AwB7sha/k712IpDo9sJA4HcZdzUECHo3baZDA6EpQ9fWKG8kVX2L6o7pXT+oW8Izld+aafdOoUQWA1CUljoJ1IVYpAwXTn0jWy5sdLJtJ60+NwuDtAwu8W5zhmYAo+h6sJ7eAwbcpGT6rGBvNrudfCSsdLFiLu6SZZtWxcWp6OQ45C669WtQrlXF7RqvsONq2veb8P9caQbv5xUmv852x4jeBw=="
+    },
+    "aes": {
+      "mode": "AES-256-GCM",
+      "nonce_b64": "yHxRcILX7YtAdvEz",
+      "ciphertext_b64": "GxO2AFa5nxVgBazVES6xPdshTol5xuWp2GIxLhPNyXMvEcq2BaejEDj0drtRkoMXM4M8KzIT3BE/2noC1jGJhi6LQVlCtSQ7zpvPAXGHl3rE6LZi7XahPDCEFSlj72PyuSSGgA8jPxzetMxY6xKIMifZ5xInGb/R/0lZnjGz18tHhL4CXAHy5h4pY1i8nDALvRn7yEpOhZ/d+u8TweKWFhtUZIbpYRj9D5GM7wEqi8JuMGAMjZTF/hpW4rR7VWEvzHJGOBbuLYyoqGUmEPy1QsZlREG24i86akcxkpcWuwOmi9Tfwpk2rywX1kmDcinbt3W1LvUxR0EgFebpo0zxzIAJGWSm0TUNaym3zcVqySHpPJCNA8JRt+YCocPZYcyX0Ncc+OtDSBJVHsjKfx5vCrk2kwSGKqL7n0lBL4hiuOL876MizANuzQrKDyeP08iodzIs1UdcDcc5iZNQ8+NfTu1n6gZ9UlFjPn1Wy4ZC8UC4O8aOba+S/JvcsDVajANnIixcUpWdFn0vwWRCe6bGojy8DQsqF0lw7xfde1p2EdwCcLAa2wlQ+jrXLxJ0EUk4KX5eAvwjI69YTFVNgFeO1vzrLQpK0+zFFDwAkWP5tq+ABfC8pw==",
+      "tag_b64": "7C7+3PcfiYEead+FT62ucg=="
+    },
+    "hash": {
+      "sha256_plaintext_hex": "132f73750c9b1a9a448de37db17620916a46fd960309de33b935f7e06d66042d",
+      "sha256_protected_payload_hex": "7faaa77314ad6ab43cf556097aa9400df4902cbf1a1c3f57622ea182233646b4"
+    }
+  },
+  "signature": {
+    "algorithm": "Schnorr",
+    "p": 2039,
+    "q": 1019,
+    "g": 4,
+    "public_y": 496,
+    "e": 300,
+    "s": 460,
+    "message_signed": "SHA256(canonical protected_payload)"
+  }
+}

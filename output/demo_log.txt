@@ -1,0 +1,38 @@
+=== PROGRAM KRIPTO HIBRIDA + STEGANOGRAFI ===
+Nama : Kevin Rorista Kaban
+NIM  : 231112119
+
+[1] Enkripsi + tanda tangan + steganografi
+Input pesan                 : /mnt/data/hybrid_stego_crypto_kevin/input/pesan.txt
+Cover image                 : /mnt/data/hybrid_stego_crypto_kevin/assets/cover.png
+Output stego image          : /mnt/data/hybrid_stego_crypto_kevin/output/stego_image.png
+Ukuran payload stego        : 2679 bytes
+
+Parameter Diffie-Hellman:
+p = 2039
+g = 7
+A = g^a mod p = 1429
+B = g^b mod p = 1306
+a private pengirim       = 170
+b private penerima       = 1011
+Shared secret pengirim   = 516
+Shared secret penerima   = 516
+AES key SHA256(shared)   = 4771bef2c04a34b548b77ea7581cf821152d9dea9c2c85151a07856fe3639314
+
+Hash dan signature:
+SHA256 plaintext           = 132f73750c9b1a9a448de37db17620916a46fd960309de33b935f7e06d66042d
+SHA256 protected payload   = 7faaa77314ad6ab43cf556097aa9400df4902cbf1a1c3f57622ea182233646b4
+Schnorr private x demo    = 746
+Schnorr nonce k demo      = 840
+Schnorr r = g^k mod p     = 960
+Schnorr public y          = 496
+Schnorr e                 = 300
+Schnorr s                 = 460
+
+[2] Ekstraksi + verifikasi + dekripsi
+Signature Schnorr valid     : True
+Kunci DH = kunci RSA        : True
+Hash plaintext cocok        : True
+Output pesan hasil dekripsi : /mnt/data/hybrid_stego_crypto_kevin/output/recovered_message.txt
+
+KESIMPULAN: Sistem berhasil. Pesan dapat diekstrak, signature valid, dan plaintext pulih utuh.

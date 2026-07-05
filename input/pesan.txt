@@ -1,0 +1,11 @@
+Tugas Program Kripto Hibrida + Steganografi
+Nama: Kevin Rorista Kaban
+NIM: 231112119
+
+Pesan rahasia ini diproses menggunakan sistem hibrida:
+- Pertukaran kunci Diffie-Hellman menghasilkan shared secret.
+- SHA-256 menurunkan shared secret menjadi kunci AES-256.
+- AES-256-GCM mengenkripsi isi pesan.
+- RSA-2048-OAEP mengamankan kunci AES.
+- Schnorr membuat tanda tangan digital terhadap protected payload.
+- Modifikasi LSB menyisipkan paket terenkripsi ke gambar stego.
